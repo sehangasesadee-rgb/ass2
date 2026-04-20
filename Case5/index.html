@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Slider</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #000;
+        }
+
+        .slider-container {
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            position: relative;
+            transform-origin: top left;
+            transition: transform 0.3s ease;
+        }
+
+        .slider-wrapper {
+            display: flex;
+            width: 400%;
+            height: 100%;
+            animation: slide 15s infinite alternate-reverse ease-in-out;
+        }
+
+        .slider-wrapper img {
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+        }
+
+        @keyframes slide {
+            0%, 20% {
+                transform: translateX(0);
+            }
+            25%, 45% {
+                transform: translateX(-25%);
+            }
+            50%, 70% {
+                transform: translateX(-50%);
+            }
+            75%, 95% {
+                transform: translateX(-75%);
+            }
+            100% {
+                transform: translateX(0);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .slider-container {
+            }
+        }
+
+        @media (max-width: 600px) {
+            .slider-wrapper img {
+                height: 100vh;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="slider-container">
+    <div class="slider-wrapper">
+        <img src="../assets/backiee-208441-landscape.jpg" alt="Img 1">
+        <img src="../assets/sadu8.jpg" alt="Img 2">
+        <img src="../assets/wall.png" alt="Img 3">
+        <img src="../assets/Wallpaper%20girl%20feminist%20_%20cukkiiiii%20in%202019%20_%20hátterek%20_%20Computer%20screen%20wallpaper,%20Laptop%20wallpaper%20desktop%20wallpapers,%20Laptop%20wallpaper.jpeg" alt="Img 4">
+    </div>
+</div>
+
+</body>
+</html>
